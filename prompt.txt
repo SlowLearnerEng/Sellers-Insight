@@ -1,0 +1,23 @@
+# Product Shortlisting Search Query Template
+#
+# This file defines how the search query (q parameter) is constructed
+# for each product when calling the IMMS search API.
+#
+# The query is built from the input CSV columns as follows:
+#
+#   q = <product_name> <specs>
+#
+# Example:
+#   product_name : "Oxygen Cylinder on Rent"
+#   specs        : "Type: rental | Capacity: 50"
+#   => q         : "Oxygen Cylinder on Rent Type: rental | Capacity: 50"
+#
+# The seller is filtered via:
+#   options.filters.glusrid.data = <seller_glid>
+#
+# source is always set to:
+#   source = mdc.search
+#
+# Edit this file to change how the query string is assembled.
+# The template variable {query} is the combined product_name + specs string.
+QUERY_TEMPLATE={query}

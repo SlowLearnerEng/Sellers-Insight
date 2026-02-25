@@ -1,0 +1,3 @@
+seller_glid,seller_name,file_id,product_name,in_stock,price,currency,price_unit,specs
+58394,Ramachandran,9257,Oxygen Cylinder on Rent,not sold,160,INR,month,Type: rental | Capacity: 50
+58394,Ramachandran,9257,Oxygen Cylinder on Rent [10 liter],not sold,,,,Capacity: 10 | Type: rental
